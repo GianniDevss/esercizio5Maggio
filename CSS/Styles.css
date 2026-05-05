@@ -1,0 +1,7 @@
+.pagamento button{
+    border-radius: 30%;
+}
+
+.pagamento button:hover{
+    color: aqua;
+}
